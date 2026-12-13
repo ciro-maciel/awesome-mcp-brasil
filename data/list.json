@@ -41,7 +41,8 @@
             "description": "Impostos, documentos fiscais e obrigações.",
             "items": [
                 { "name": "MCP Fiscal Brasil", "url": "https://github.com/DeHor-Labs/mcp-fiscal-brasil", "description": "Servidor MCP fiscal: CNPJ, NF-e, NFS-e, CT-e, SPED, eSocial, Simples Nacional e a reforma tributária.", "tags": ["codigo-aberto", "gratis"], "added": "2026-11-10" },
-                { "name": "MCP Server ACBrNFe", "url": "https://github.com/Code4Delphi/MCP-Server-ACBrNFe", "description": "Geração e envio de NF-e com o componente ACBrNFe, em Delphi.", "tags": ["codigo-aberto", "gratis"], "added": "2026-11-10" }
+                { "name": "MCP Server ACBrNFe", "url": "https://github.com/Code4Delphi/MCP-Server-ACBrNFe", "description": "Geração e envio de NF-e com o componente ACBrNFe, em Delphi.", "tags": ["codigo-aberto", "gratis"], "added": "2026-11-10" },
+                { "name": "Quorify", "url": "https://quorifyapp.com.br/api-fiscal", "description": "Folha e tributos de 2026 para agentes: salário líquido com o redutor do IRRF, férias, 13º, rescisão, DAS-MEI e ITBI, por MCP remoto.", "tags": ["gratis", "pago", "api"], "added": "2026-12-13" }
             ]
         },
         {
