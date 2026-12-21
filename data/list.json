@@ -103,6 +103,7 @@
             "description": "Os sistemas de gestão mais usados por empresas brasileiras.",
             "items": [
                 { "name": "bling-erp-mcp-server", "url": "https://github.com/tempont/bling-erp-mcp-server", "description": "Servidor MCP não oficial para o Bling ERP.", "tags": ["codigo-aberto", "gratis"], "added": "2026-11-10" },
+                { "name": "Comando1", "url": "https://comando.one/conectar-ia", "description": "Servidor MCP remoto e oficial do ERP Comando1 para consultar clientes, faturas, contratos e fluxo de caixa, emitir NFS-e e criar cobranças por Pix ou boleto.", "tags": ["oficial"], "added": "2026-12-21" },
                 { "name": "Conta Azul MCP", "url": "https://github.com/douglac/contaazul-mcp", "description": "Conecta o ERP Conta Azul ao Claude, ao Cursor e a agentes: vendas, clientes e produtos.", "tags": ["codigo-aberto", "gratis"], "added": "2026-11-10" },
                 { "name": "olist-mcp-server", "url": "https://github.com/opastorello/olist-mcp-server", "description": "Servidor MCP para a API v3 do Olist ERP (Tiny), com ferramentas geradas da especificação OpenAPI.", "tags": ["codigo-aberto", "gratis"], "added": "2026-11-10" }
             ]
