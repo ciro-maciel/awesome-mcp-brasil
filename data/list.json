@@ -92,6 +92,13 @@
             "title": "Comércio eletrônico e marketplaces",
             "description": "Lojas, marketplaces e o comércio da América Latina.",
             "items": [
+                {
+                  "name": "CupomDescontos",
+                  "url": "https://github.com/ducrz/cupomdescontos-mcp",
+                  "description": "Servidor MCP remoto de cupons e lojas do Brasil: busca e verificação de códigos, cálculo de preço final e datas comerciais.",
+                  "tags": ["gratis"],
+                  "added": "2027-01-02"
+                },
                 { "name": "MCP Dev LATAM", "url": "https://github.com/codespar/mcp-dev-latam", "description": "Servidores MCP para o comércio na América Latina: Pix, NF-e, bancos, fiscal, logística e mensagens.", "tags": ["codigo-aberto", "gratis"], "added": "2026-11-10" },
                 { "name": "mcp-mercado-livre", "url": "https://github.com/newerton/mcp-mercado-livre", "description": "Servidor MCP para interagir com a API do Mercado Livre.", "tags": ["codigo-aberto", "gratis"], "added": "2026-11-10" },
                 { "name": "nuvemshop-mcp-server", "url": "https://github.com/AlexandreProenca/nuvemshop-mcp-server", "description": "Servidor MCP para a API da Nuvemshop: produtos, pedidos e clientes.", "tags": ["codigo-aberto", "gratis"], "added": "2026-11-10" }
